@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clasifica los Animales</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="game-container">
+        <h1>🐾 Clasifica los Animales 🐾</h1>
+        
+        <div class="score-board">
+            <div class="score-item">
+                <div>Correctas</div>
+                <span id="correct">0</span>
+            </div>
+            <div class="score-item">
+                <div>Incorrectas</div>
+                <span id="incorrect">0</span>
+            </div>
+            <div class="score-item">
+                <div>Puntos</div>
+                <span id="points">0</span>
+            </div>
+        </div>
+
+        <div id="game-area">
+            <div class="animal-card" id="animal-card">
+                <div class="animal-emoji" id="animal-emoji"></div>
+                <div class="animal-name" id="animal-name"></div>
+            </div>
+
+            <div class="categories">
+                <button class="category-btn mamifero" onclick="checkAnswer('mamífero')">
+                     Mamífero
+                </button>
+                <button class="category-btn ave" onclick="checkAnswer('ave')">
+                     Ave
+                </button>
+                <button class="category-btn reptil" onclick="checkAnswer('reptil')">
+                     Reptil
+                </button>
+                <button class="category-btn pez" onclick="checkAnswer('pez')">
+                     Pez
+                </button>
+            </div>
+        </div>
+
+        <div class="game-over" id="game-over">
+            <h2>¡Juego Terminado!</h2>
+            <p style="font-size: 1.5em; margin: 20px 0;">Has completado todos los animales</p>
+            <button class="restart-btn" onclick="restartGame()">Jugar de Nuevo</button>
+        </div>
+    </div>
+
+    <div class="feedback" id="feedback"></div>
+
+
+
+     <script src="script.js"></script>
+    
+</body>
+</html>
